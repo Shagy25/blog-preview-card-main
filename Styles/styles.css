@@ -1,0 +1,115 @@
+:root {
+  --yellow: hsl(47, 88%, 63%);
+  --white: hsl(0, 0%, 100%);
+  --gray-500: hsl(0, 0%, 42%);
+  --gray-950: hsl(0, 0%, 7%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Figtree, sans-serif;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--yellow);
+  color: var(--gray-950);
+  font-size: 1rem;
+  min-height: 100vh;
+  font-weight: 500;
+}
+
+.container {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.card {
+  background-color: var(--white);
+  text-align: left;
+  max-width: 384px;
+  width: 100%;
+  padding: 1.5rem;
+  border: 1px solid rgb(0, 0, 0);
+  border-radius: 20px;
+  box-shadow: 0.5rem 0.5rem rgb(0, 0, 0);
+}
+
+.card__image {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+  margin-bottom: 0.875rem;
+}
+
+.card__head {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 800;
+  background-color: var(--yellow);
+  padding: 0.35rem 0.75rem;
+  margin: 0.75rem 0;
+  border-radius: 5px;
+}
+
+.card__date {
+  display: block;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.card__title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+h1 > a {
+  text-decoration: none;
+  color: var(--gray-950);
+  transition: color 0.2s;
+}
+
+h1 > a:focus {
+  color: var(--yellow);
+}
+
+h1 > a:hover {
+  color: var(--yellow);
+}
+
+.card__paragraph {
+  color: var(--gray-500);
+  margin-bottom: 1.5rem;
+  line-height: 1.5rem;
+}
+
+.card__avatar {
+  max-width: 32px;
+}
+
+.card__name {
+  font-size: 0.875rem;
+  font-weight: 800;
+}
+
+.card__footer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+  padding: 16px;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
