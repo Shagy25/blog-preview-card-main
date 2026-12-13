@@ -28,8 +28,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/Shagy25/blog-preview-card-main)
-- Live Site URL: [Add live site URL here](https://shagy25.github.io/blog-preview-card-main/)
+- Solution URL: [GitHub repository](https://github.com/Shagy25/blog-preview-card-main)
+- Live Site URL: [Live site](https://shagy25.github.io/blog-preview-card-main/)
 
 ## My process
 
