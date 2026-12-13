@@ -28,8 +28,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Add solution URL here](https://github.com/Shagy25/blog-preview-card-main)
+- Live Site URL: [Add live site URL here](https://shagy25.github.io/blog-preview-card-main/)
 
 ## My process
 
@@ -37,7 +37,8 @@ Users should be able to:
 - HTML structure. `main` element containing a card: an image, a "Learning" tag, a `time` element with the date, an `h1` heading with a link, a paragraph, and a card footer (containing an avatar and a name). Below this, a separate `footer` for attribution.
 - Basic CSS.
   - Defined color variables in `:root`.
-  - Reset margins and applied `box-sizing: border-box` to all elements. -`body`: set to a flex column, `min-height: 100vh`, yellow background, and applied the font.
+  - Reset margins and applied `box-sizing: border-box` to all elements.
+  - `body`: set to a flex column, `min-height: 100vh`, yellow background, and applied the font.
   - `.container`: set to `flex: 1` to center the card.
 - Card. Set `max-width: 384px` and `width: 100%`, added padding, border-radius, and a shadow.
 - Internal elements. Image set to `display: block`, tag set to `inline-block`, plus the date, heading, and paragraph. Card footer uses flexbox with `gap` and `align-items: center`, including the avatar.
@@ -64,4 +65,4 @@ Users should be able to:
 
 ### AI Collaboration
 
-- Mainly using Claude for checking my code. Askig for hints
+- Mainly using Claude for checking my code. Asking for hints
